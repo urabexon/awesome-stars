@@ -47,7 +47,7 @@
 
 ## Assembly 
 
-- [zk-tokyo/core-program-2025](https://github.com/zk-tokyo/core-program-2025) - 2025 core program
+- [merkle-japan/core-program-2025](https://github.com/merkle-japan/core-program-2025) - 2025 core program
 
 ## C 
 
@@ -119,7 +119,7 @@
 - [sivchari/kumo](https://github.com/sivchari/kumo) - A lightweight AWS service emulator written in Go
 - [HFO4/gameboy.live](https://github.com/HFO4/gameboy.live) - 🕹️ A basic gameboy emulator with terminal "Cloud Gaming" support
 - [ras0q/go-backend-template](https://github.com/ras0q/go-backend-template) - 短期間でWebアプリを開発する際のバックエンドのGo実装例
-- [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) - A developer-friendly API for converting many document formats into PDF files, and more!
+- [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) - A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.
 - [ibmdb/go_ibm_db](https://github.com/ibmdb/go_ibm_db) - GoLang Driver for Db2 family of database servers
 - [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) - Weighs the soul of incoming HTTP requests to stop AI crawlers
 - [komari-monitor/komari](https://github.com/komari-monitor/komari) - A simple server monitor tool.
@@ -315,7 +315,7 @@
 
 ## Rust 
 
-- [furkankly/zoetrope](https://github.com/furkankly/zoetrope) - Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.
+- [furkankly/zoetrope](https://github.com/furkankly/zoetrope) - Watch a Claude Code, Codex or pi session as a live flow graph, in your terminal or your browser.
 - [GitoxideLabs/gitoxide](https://github.com/GitoxideLabs/gitoxide) - A tasteful, lean, fast & safe pure Rust implementation of Git
 - [atuinsh/atuin](https://github.com/atuinsh/atuin) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 - [tauri-apps/wry](https://github.com/tauri-apps/wry) - Cross-platform WebView library in Rust for Tauri.
@@ -416,7 +416,7 @@
 - [Engineer-Guild-Hackathon/team-8-app](https://github.com/Engineer-Guild-Hackathon/team-8-app) - 
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) - An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-- [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
+- [Effect-TS/effect](https://github.com/Effect-TS/effect) - Production-ready TypeScript for the AI era.
 - [ayuko3939/ft_transcendence](https://github.com/ayuko3939/ft_transcendence) - 
 - [vercel/next-forge](https://github.com/vercel/next-forge) - Production-grade Turborepo template for Next.js apps.
 - [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector) - Deterministic testing tools for MCP servers
